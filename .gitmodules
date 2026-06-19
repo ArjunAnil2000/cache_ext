@@ -12,4 +12,4 @@
 	url = https://github.com/cache-ext/rocksdb.git
 [submodule "vulcan_bpf"]
 	path = vulcan_bpf
-	url = git@github.com:ArjunAnil2000/vulcan_bpf.git
+	url = https://github.com/ArjunAnil2000/vulcan_bpf.git
